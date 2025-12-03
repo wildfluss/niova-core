@@ -118,10 +118,10 @@ buffer_page_size_set(void)
         return;
 
     bufferSetPageSize = sysconf(_SC_PAGESIZE);
-    NIOVA_ASSERT(bufferSetPageSize == 4096);
+    NIOVA_ASSERT(bufferSetPageSize == 16384);
 
     bufferSetPageBits = highest_set_bit_pos_from_val(bufferSetPageSize) - 1;
-    NIOVA_ASSERT(bufferSetPageBits == 12);
+    NIOVA_ASSERT(bufferSetPageBits == 14);
 }
 
 size_t
